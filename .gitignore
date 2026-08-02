@@ -1,0 +1,10 @@
+node_modules
+.next
+.env*
+!.env.example
+data/grid.json
+data/tiles/*
+!data/tiles/.gitkeep
+npm-debug.log*
+*.tsbuildinfo
+work/
